@@ -2,7 +2,6 @@
 .vscode
 .archive
 .claude
-exps
 runs
 tea_debug.log
 wandb
@@ -25,3 +24,4 @@ wandb
 **slurm**
 **.egg-info
 dataset
+.idea/
